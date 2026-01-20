@@ -1,0 +1,2 @@
+var e=document.querySelector(".burger"),t=document.querySelector(".page__mobile-menu"),c=document.querySelectorAll(".menu__link");e.addEventListener("click",function(e){e.target.classList.toggle("burger--close"),t.classList.toggle("page__mobile-menu--active")}),c.forEach(function(c){c.addEventListener("click",function(){t.classList.remove("page__mobile-menu--active"),e.classList.remove("burger--close")})});
+//# sourceMappingURL=index.5239183a.js.map
